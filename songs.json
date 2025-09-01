@@ -1,0 +1,22 @@
+{
+  "Happy": [
+    {"title": "Happy", "artist": "Pharrell Williams", "link": "https://youtu.be/ZbZSe6N_BXs"},
+    {"title": "Can't Stop the Feeling!", "artist": "Justin Timberlake", "link": "https://youtu.be/ru0K8uYEZWw"},
+    {"title": "Uptown Funk", "artist": "Mark Ronson ft. Bruno Mars", "link": "https://youtu.be/OPf0YbXqDm0"}
+  ],
+  "Sad": [
+    {"title": "Someone Like You", "artist": "Adele", "link": "https://youtu.be/hLQl3WQQoQ0"},
+    {"title": "Fix You", "artist": "Coldplay", "link": "https://youtu.be/k4V3Mo61fJM"},
+    {"title": "Let Her Go", "artist": "Passenger", "link": "https://youtu.be/RBumgq5yVrA"}
+  ],
+  "Workout": [
+    {"title": "Eye of the Tiger", "artist": "Survivor", "link": "https://youtu.be/btPJPFnesV4"},
+    {"title": "Stronger", "artist": "Kanye West", "link": "https://youtu.be/PsO6ZnUZI0g"},
+    {"title": "Till I Collapse", "artist": "Eminem", "link": "https://youtu.be/Obim8BYGnOE"}
+  ],
+  "Relax": [
+    {"title": "Weightless", "artist": "Marconi Union", "link": "https://youtu.be/UfcAVejslrU"},
+    {"title": "Clair de Lune", "artist": "Claude Debussy", "link": "https://youtu.be/CvFH_6DNRCY"},
+    {"title": "River Flows in You", "artist": "Yiruma", "link": "https://youtu.be/7maJOI3QMu0"}
+  ]
+}

@@ -1,7 +1,36 @@
 import streamlit as st
 import json
 import random
+#to send otp ..........
+import http.client
 
+conn = http.client.HTTPSConnection("api.corpus.swecha.org")
+
+payload = "{\n  \"phone_number\": \"9347981852\"\n}"
+
+headers = { 'content-type': "application/json" }
+
+conn.request("POST", "/api/v1/auth/login/send-otp", payload, headers)
+
+res = conn.getresponse()
+data = res.read()
+
+print(data.decode("utf-8"))
+#to verify otp....
+import http.client
+
+conn = http.client.HTTPSConnection("api.corpus.swecha.org")
+
+payload = "{\n  \"phone_number\": \"9347981852\",\n  \"otp_code\": \"623399\"\n}"
+
+headers = { 'content-type': "application/json" }
+
+conn.request("POST", "/api/v1/auth/login/verify-otp", payload, headers)
+
+res = conn.getresponse()
+data = res.read()
+
+print(data.decode("utf-8"))
 # Page config
 st.set_page_config(page_title="🎶 Music Mood Recommender", page_icon="🎵", layout="centered")
 
@@ -25,4 +54,5 @@ if selected_mood:
         st.markdown(f"🎵 **{track['title']}** by *{track['artist']}*")
         if track.get("link"):
             st.markdown(f"[▶️ Listen here]({track['link']})")
+
 

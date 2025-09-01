@@ -14,7 +14,7 @@ VERIFY_OTP_PATH = "/api/v1/auth/login/verify-otp"
 # Streamlit Page Config
 # --------------------------------------
 st.set_page_config(page_title="🎶 Music Mood Recommender", page_icon="🎵", layout="centered")
-st.title("🔑 OTP Login + 🎶 Music Mood Recommender")
+st.title("🎶 Music Mood Recommender")
 
 # Maintain session state
 if "logged_in" not in st.session_state:
@@ -100,6 +100,7 @@ else:
     if st.button("Logout"):
         st.session_state.logged_in = False
         st.session_state.phone = None
+
 
 
 
